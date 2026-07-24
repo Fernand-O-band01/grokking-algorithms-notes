@@ -61,7 +61,7 @@ inserts? In particular, suppose you're using binary search to search for logins
 What happens when you add new users to an array?  
 
 R: To answer this question, we need to know, how arrays works?. In quick way
-arrays store information in the memory based on this length. If its length is 5 it will  
+arrays store information in the memory based on its length. If its length is 5 it will  
 be store in a place of the memory where it can fit, but it is not leaving a free space   
 next to it so if we need to add new user to this array, we need to do 
 a Memory Reallocation, adding more work and load to the process; We also have to insert  
